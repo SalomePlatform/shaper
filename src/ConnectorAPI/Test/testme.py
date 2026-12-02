@@ -43,8 +43,8 @@ class SalomeSession(object):
 
     def __del__(self):
         port = os.getenv('NSPORT')
-        from salome.kernel import killSalomeWithPort_impl
-        killSalomeWithPort_impl.killMyPort(port)
+        import killSalomeWithPort
+        killSalomeWithPort.killMyPort(port)
         return
     pass
 

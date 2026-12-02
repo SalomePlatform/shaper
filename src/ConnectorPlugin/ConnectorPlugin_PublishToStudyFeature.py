@@ -26,10 +26,10 @@ import EventsAPI
 from GeomAPI import *
 import GeomAlgoAPI
 
-from salome.kernel import salome
+import salome
 from salome.shaper import model
 
-from salome.kernel import SHAPERSTUDY_ORB
+import SHAPERSTUDY_ORB
 import SHAPERSTUDY_utils
 
 ## @ingroup Plugins

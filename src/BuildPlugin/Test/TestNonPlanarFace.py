@@ -19,7 +19,7 @@
 
 """Test de la création de faces gauches"""
 
-from salome.kernel import salome
+import salome
 
 salome.salome_init()
 

@@ -17,7 +17,7 @@
 # See http://www.salome-platform.org/ or email : webmaster.salome@opencascade.com
 #
 import sys
-from salome.kernel import salome
+import salome
 
 salome.standalone()
 salome.salome_init()

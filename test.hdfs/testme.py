@@ -48,7 +48,7 @@ if __name__ == '__main__':
 
   isOk = True
   error = ""
-  runSalome = os.path.join(os.getenv("KERNEL_ROOT_DIR"), "bin", "salome", "runSalome.py")
+  runSalome = os.path.join(os.getenv("GUI_ROOT_DIR"), "bin", "salome", "runSalome.py")
   cmd= [runSalome , "--modules", "SHAPER,GEOM,SHAPERSTUDY", "--gui", "--splash", "0", test_hdfpy, "args:" + hdffile + "," + testdatafile + "," + testlogfile]
   if platform.system() == "Windows" :
     cmd = ["python3", *cmd]
@@ -57,10 +57,10 @@ if __name__ == '__main__':
     proc.communicate(timeout = testTimeout)
   except subprocess.TimeoutExpired:
     isOk = False
-    from salome.kernel import salome_utils
+    import salome_utils
     port = salome_utils.getPortNumber()
-    from salome.kernel import killSalomeWithPort_impl
-    killSalomeWithPort_impl.killMyPort(port)
+    import killSalomeWithPort
+    killSalomeWithPort.killMyPort(port)
     error = "Killed by CPU limit."
 
   assert isOk, "Test failed. {}".format(error)

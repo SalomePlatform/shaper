@@ -20,7 +20,7 @@
 import os
 from salome.shaper import model
 
-from salome.kernel import salome
+import salome
 salome.standalone()
 salome.salome_init(embedded=True)
 

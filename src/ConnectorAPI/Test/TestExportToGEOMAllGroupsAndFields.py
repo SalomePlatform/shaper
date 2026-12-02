@@ -21,7 +21,7 @@ import os
 import tempfile
 
 import sys
-from salome.kernel import salome
+import salome
 
 salome.standalone()
 salome.salome_init()

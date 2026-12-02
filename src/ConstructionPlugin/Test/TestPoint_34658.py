@@ -18,7 +18,7 @@
 #
 
 import sys
-from salome.kernel import salome
+import salome
 from ModelAPI import *
 
 def assertPoint(aPoint):

@@ -25,7 +25,7 @@ if 'SALOME_USE_PYSIDE' in os.environ:
 else:
   from PyQt5.Qt import QApplication
 
-from salome.kernel import salome
+import salome
 salome.salome_init_without_session()
 salome.salome_init(embedded=True)
 if QApplication.instance() is None:
@@ -113,9 +113,9 @@ assert(Scale_1.result().resultSubShapePair()[0].hasTexture())
 
 
 # Close SALOME GUI
-from salome.kernel import salome_utils
-from salome.kernel import killSalomeWithPort_impl
+import salome_utils
+import killSalomeWithPort
 
 port = salome_utils.getPortNumber(False)
 if port:
-  killSalomeWithPort_impl.killMyPort(port)
+  killSalomeWithPort.killMyPort(port)
