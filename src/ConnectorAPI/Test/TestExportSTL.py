@@ -25,14 +25,14 @@
 # Initialization of the test
 #=========================================================================
 
-from salome.kernel import salome
+import salome
 salome.standalone()
 
 import os
 import math
 from tempfile import TemporaryDirectory
 
-from salome.kernel import GEOM
+import GEOM
 
 from ModelAPI import *
 

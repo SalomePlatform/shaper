@@ -8,7 +8,7 @@ __revision__ = "V02.01"
 nom_objet = "meli-melo"
 fichier = "midSurface_2.stp"
 
-from salome.kernel import salome
+import salome
 
 salome.salome_init()
 

@@ -24,7 +24,7 @@
 # Initialization of the test
 #=========================================================================
 
-from salome.kernel import salome
+import salome
 
 import os
 import math

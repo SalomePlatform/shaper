@@ -43,11 +43,11 @@ __revision__ = "V11.27"
 import os
 import tempfile
 
-from salome.kernel import salome
+import salome
 
 salome.salome_init()
 
-from salome.kernel import SALOMEDS
+import SALOMEDS
 from SketchAPI import *
 from salome.shaper import model
 from salome.shaper import geom

@@ -1,6 +1,6 @@
 #!/usr/bin/env python
 
-from salome.kernel import salome
+import salome
 salome.salome_init()
 
 from salome.shaper import model

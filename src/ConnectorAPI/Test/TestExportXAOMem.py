@@ -26,7 +26,7 @@
 # Initialization of the test
 #=========================================================================
 
-from salome.kernel import salome
+import salome
 salome.standalone()
 salome.salome_init(embedded=True)
 
@@ -38,7 +38,7 @@ from ModelAPI import *
 from GeomAlgoAPI import *
 from salome.shaper import model
 
-from salome.kernel import GEOM
+import GEOM
 from salome.geom import geomBuilder
 geompy = geomBuilder.New()
 
